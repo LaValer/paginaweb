@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a0a0a">
+  <title>Gracias, querido Alex</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="aviso" role="dialog" aria-modal="true" aria-labelledby="aviso-titulo">
+    <div class="caja">
+      <svg width="72" height="64" viewBox="0 0 72 64" role="img" aria-label="Advertencia">
+        <path d="M36 4L69 60H3Z" fill="#ffc83d" stroke="#24174a" stroke-width="5" stroke-linejoin="round"/>
+        <path d="M36 23V40M36 49V50" stroke="#24174a" stroke-width="6" stroke-linecap="round"/>
+      </svg>
+      <h2 id="aviso-titulo">Un secreto para ti</h2>
+      <p><b>No apto para otras personas (ojito). Es solo para ti, guárdame el secreto, por favor.</b></p>
+      <p>Esta página solo estará disponible por poco tiempo.</p>
+      <p>Perdóname por enviar esto. Espero que puedas verlo, porque te contaré muchas historias. :')</p>
+      <button class="boton" id="ok" type="button">Entrar</button>
+    </div>
+  </div>
+
+  <main id="app" inert>
+    <header class="portada">
+      <h1>Acompáñame a dar una vuelta mas conmigo</h1>
+      <p class="introduccion">Cada caballito guarda un mes y una historia importante para mi.</p>
+    </header>
+
+    <section class="atraccion" aria-label="Carrusel de recuerdos">
+      <div id="escena"><div id="inclinado"><div id="giro"></div></div></div>
+      <p class="instruccion">Arrastra para girar · Toca un caballito para abrir sus recuerdos</p>
+    </section>
+    <nav id="base" aria-label="Otras secciones"></nav>
+  </main>
+
+  <dialog id="modal" aria-labelledby="titulo">
+    <button class="cerrar" aria-label="Cerrar" type="button">×</button>
+    <div id="titulo"></div>
+    <div id="cuerpo"></div>
+  </dialog>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
