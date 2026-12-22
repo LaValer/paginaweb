@@ -1,4 +1,4 @@
-const FECHA_LIMITE = new Date(2026, 11, 21, 23, 59, 59);
+const FECHA_LIMITE = new Date(2026, 12, 25, 23, 59, 59);
 const CANTIDAD_CABALLOS = 10;
 
 // historia = UNA descripción por mes | fotos = nombres de archivos en img
